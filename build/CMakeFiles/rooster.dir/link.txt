@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/rooster.dir/main.cpp.o CMakeFiles/rooster.dir/NeuralNetwork.cpp.o CMakeFiles/rooster.dir/utils.cpp.o -o rooster

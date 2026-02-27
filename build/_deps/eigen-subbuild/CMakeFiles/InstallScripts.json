@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/abhijeetdutta/MNIST/build/_deps/eigen-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
